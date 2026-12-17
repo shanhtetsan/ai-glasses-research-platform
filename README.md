@@ -8,6 +8,19 @@ A researcher starts a session, watches whether data from the glasses is still
 arriving, and afterwards reviews each question the participant asked and each
 answer the AI gave, with timing and camera keyframes, and tags what went wrong.
 
+## Screenshots
+
+Shown with sample test data (no participant data).
+
+**Sessions** — every session, its status, and how many turns and events it captured.
+![Sessions list](docs/screenshots/sessions.png)
+
+**Live control** — start/end a session and a test, flag a moment, and see whether data is still arriving.
+![Live control page](docs/screenshots/live.png)
+
+**Review** — each question and answer with its latency, annotated by the researcher.
+![Session review page](docs/screenshots/review.png)
+
 ## How it fits together
 
 ```
